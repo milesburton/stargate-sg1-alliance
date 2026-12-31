@@ -1,0 +1,24 @@
+node_modules/
+coverage/
+
+# Never commit game data or anything derived from it
+*.iso
+*.xiso
+*.chd
+*.xbe
+games/
+hdd/
+hle/
+covers/
+install/
+
+# Emulator binaries, settings and logs (hold local paths)
+*.exe
+*.zip
+*.AppImage
+xbased.ini
+*.log
+
+.env
+*.local.md
+.mcp.json
